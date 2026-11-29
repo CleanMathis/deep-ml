@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T08:54:11.926Z",
+  "generated_at": "2026-11-29T11:00:44.872Z",
   "items": {
     "problem:39": {
       "kind": "problem",
@@ -1575,6 +1575,19 @@
       "path": "math/0048-pseudoinverse-and-minimum-norm-least-squares",
       "first_solved_at": "2026-11-27T08:54:06.271Z",
       "last_pushed_at": "2026-11-27T08:54:06.271Z"
+    },
+    "problem:119": {
+      "kind": "problem",
+      "id": "119",
+      "title": "Solve System of Linear Equations Using Cramer's Rule",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/119",
+      "path": "problems/0119-solve-system-of-linear-equations-using-cramer-s-rule",
+      "first_solved_at": "2026-11-29T11:00:37.737Z",
+      "last_pushed_at": "2026-11-29T11:00:37.737Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
