@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:03:14.913Z",
+  "generated_at": "2026-12-19T11:54:25.643Z",
   "items": {
     "problem:39": {
       "kind": "problem",
@@ -1648,9 +1648,9 @@
       "url": "https://www.deep-ml.com/problems/117",
       "path": "problems/0117-compute-orthonormal-basis-for-2d-vectors",
       "first_solved_at": "2026-12-18T16:00:34.469Z",
-      "last_pushed_at": "2026-12-18T16:03:10.592Z",
+      "last_pushed_at": "2026-12-19T11:54:21.723Z",
       "language": "python",
-      "lines": 17
+      "lines": 16
     }
   }
 }
